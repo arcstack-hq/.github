@@ -1,4 +1,4 @@
-### Hey, we're ArcStack 👋
+### Hey, we're ArkStack 👋
 
 We build **powerful, flexible, and developer-friendly** open source utilities that help you ship faster with less stress.
 
